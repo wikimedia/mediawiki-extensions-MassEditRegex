@@ -83,12 +83,22 @@ $specialPageAliases['sr-el'] = [
 	'MassEditRegex' => [ 'Masovno_uređivanje_regularnih_izraza' ],
 ];
 
-/** Simplified Chinese (中文（简体）‎) */
-$specialPageAliases['zh-hans'] = [
-	'MassEditRegex' => [ '批量正则编辑' ],
+/** Chinese (中文) */
+$specialPageAliases['zh'] = [
+	'MassEditRegex' => [ 'MassEditRegex' ],
 ];
 
-/** Traditional Chinese (中文（繁體）‎) */
+/** Simplified Chinese (中文（简体）) */
+$specialPageAliases['zh-hans'] = [
+	'MassEditRegex' => [ '正则表达式大量编辑', '批量正则编辑' ],
+];
+
+/** Traditional Chinese (中文（繁體）) */
 $specialPageAliases['zh-hant'] = [
-	'MassEditRegex' => [ '大量編輯_Regex' ],
+	'MassEditRegex' => [ '正規表示式大量編輯', '大量編輯_Regex' ],
+];
+
+/** Chinese (Hong Kong) (中文（香港）) */
+$specialPageAliases['zh-hk'] = [
+	'MassEditRegex' => [ '正則表達式大量編輯' ],
 ];
