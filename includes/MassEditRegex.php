@@ -72,7 +72,7 @@ class MassEditRegex {
 				ContentHandler::makeContent( $newText, $title ),
 				$this->user,
 				$this->summary,
-				EDIT_UPDATE | EDIT_FORCE_BOT | EDIT_DEFER_UPDATES,
+				EDIT_UPDATE | EDIT_FORCE_BOT,
 				$rev->getId()
 			);
 		}
