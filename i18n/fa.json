@@ -6,6 +6,7 @@
 			"Ebrahim",
 			"Ebraminio",
 			"Jeeputer",
+			"LProfo",
 			"Mjbmr",
 			"Reza1615"
 		]
@@ -38,7 +39,7 @@
 	"masseditregex-listtype-pagenames": "نام‌های صفحه (ویرایش این صفحه‌ها)",
 	"masseditregex-listtype-pagename-prefixes": "پیشوند‌های نام صفحه (ویرایش صفحات دارای نام‌هایی که با این متن شروع می‌شوند)",
 	"masseditregex-listtype-categories": "نام‌های دسته (ویرایش هر صفحه درون این دسته‌بندی‌ها)",
-	"masseditregex-listtype-backlinks": "پیوندهای گذشته (ویرایش صفحاتی که که به اینها پیوند می‌شوند)",
+	"masseditregex-listtype-backlinks": "پیوندهای گذشته (ویرایش صفحه‌هایی که که به این‌ها پیوند می‌شوند)",
 	"masseditregex-exprnomatch": "عبارت \"$1\" با هیچ صفحه‌ای مطابقت ندارد.",
 	"masseditregex-badregex": "ریجکس نامعتبر:",
 	"masseditregex-editfailed": "ویرایش نشد:",
