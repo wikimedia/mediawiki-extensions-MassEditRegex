@@ -48,7 +48,7 @@
 	"right-masseditregex": "جایگزین محتوای صفحه با استفاده از عبارات منظم",
 	"masseditregex-norevisions": "نسخه‌ای برای ویرایش یافت نشد",
 	"masseditregex-blocked": "دسترسی حساب کاربری شما بسته شده است",
-	"masseditregex-readonlydb": "پایگاه داده تنها قابل خواندن است",
+	"masseditregex-readonlydb": "پایگاه‌داده تنها قابل خواندن است",
 	"masseditregex-js-clientside": "اجرا در مرورگر",
 	"masseditregex-js-jobdone": "کامل",
 	"masseditregex-js-working": "در حال پردازش... ($1 مورد مانده)",
