@@ -2,7 +2,8 @@
 	"@metadata": {
 		"authors": [
 			"AnakngAraw",
-			"Leeheonjin"
+			"Leeheonjin",
+			"Jojit fb"
 		]
 	},
 	"action-masseditregex": "magsagawa ng isang buntunang pamamatnugot",
@@ -32,7 +33,7 @@
 	"masseditregex-listtype-pagenames": "Mga pangalan ng pahina (baguhin ang mga pahinang ito)",
 	"masseditregex-listtype-pagename-prefixes": "Mga unlapi ng pangalan ng pahina (baguhin ang mga pahina na may mga pangalan nagsisimula sa tekstong ganito)",
 	"masseditregex-listtype-categories": "Pangalan ng mga kategorya (baguhin ang bawat isang pahinang may ganitong mga kategorya)",
-	"masseditregex-listtype-backlinks": "Mga kawing-pabalik (baguhin ang mga pahinang umuugnay sa mga ito)",
+	"masseditregex-listtype-backlinks": "Mga backlink (baguhin ang mga pahinang umuugnay sa mga ito)",
 	"masseditregex-exprnomatch": "Ang pagsasaad na \"$1\" ay hindi tumugma sa anumang mga pahina.",
 	"masseditregex-badregex": "Hindi tanggap na regex:",
 	"masseditregex-editfailed": "Nabigo ang pagpatnugot:",
