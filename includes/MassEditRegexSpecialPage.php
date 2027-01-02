@@ -18,6 +18,7 @@ use MediaWiki\Cache\BacklinkCacheFactory;
 use MediaWiki\Category\Category;
 use MediaWiki\CommentFormatter\CommentFormatter;
 use MediaWiki\Html\Html;
+use MediaWiki\Search\SearchEngineFactory;
 use MediaWiki\Title\Title;
 
 /// Maximum number of pages/diffs to display when previewing the changes
@@ -66,6 +67,7 @@ class MassEditRegexSpecialPage extends SpecialPage {
 	function __construct(
 		private readonly BacklinkCacheFactory $backlinkCacheFactory,
 		private readonly CommentFormatter $commentFormatter,
+		private readonly SearchEngineFactory $searchEngineFactory,
 	) {
 		parent::__construct( 'MassEditRegex' );
 	}
@@ -114,24 +116,20 @@ class MassEditRegexSpecialPage extends SpecialPage {
 						break;
 
 					case 'pagename-prefixes':
-						$prefixSearch = new StringPrefixSearch;
-						$titles = $prefixSearch->search( $pageTitle,
-							$pageCountLimit - $iArticleCount );
+						$limit = $pageCountLimit - $iArticleCount;
+						if ( $limit <= 0 ) {
+							break;
+						}
+						$searchEngine = $this->searchEngineFactory->create();
+						$searchEngine->setLimitOffset( $limit );
+						$titles = $searchEngine->defaultPrefixSearch( $pageTitle );
 						if ( !$titles ) {
 							$errors[] = $this->msg( 'masseditregex-exprnomatch',
 								$pageTitle )->escaped();
 							$iArticleCount++;
 							break;
 						}
-
-						foreach ( $titles as $title ) {
-							$t = Title::newFromText( $title );
-							if ( !$t ) {
-								$errors[] = $this->msg( 'masseditregex-page-not-exists', $title )->escaped();
-							} else {
-								$titleArray[] = $t;
-							}
-						}
+						$titleArray = $titles;
 						break;
 
 					case 'categories':
